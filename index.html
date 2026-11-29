@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimeZone API</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+
+        <!-- Current Time Zone -->
+        <section class="timezone-section">
+            <h1>TimeZone API</h1>
+            <h2>Your Current Time Zone</h2>
+
+            <div id="currentTimezone" class="timezone-card">
+                <p>Loading your current timezone...</p>
+            </div>
+        </section>
+
+        <!-- Address Search -->
+        <section class="search-section">
+            <h2>Enter Address</h2>
+
+            <form id="addressForm">
+                <input
+                    type="text"
+                    id="addressInput"
+                    placeholder="Enter address"
+                >
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <p id="errorMessage" class="error"></p>
+
+            <!-- Search Result -->
+            <div id="resultSection" hidden>
+                <h2>Your result</h2>
+
+                <div id="resultTimezone" class="timezone-card">
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
